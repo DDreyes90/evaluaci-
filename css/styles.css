@@ -1,0 +1,592 @@
+/* =====================================================
+   styles.css — TAWENO SUSHI
+   Completa los estilos según el mockup adjunto
+   ===================================================== */
+
+/* Reset base */
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Tu código va aquí */
+body {
+
+  font-size: 1.6rem;
+}
+.contenedor{
+width: 140rem;
+margin: 0 auto;
+}
+
+.navbar{
+  background-color: white;
+  height: 5.2rem;
+  border-bottom: 0.1rem solid #e0ddd5;
+  padding-left: 3.2rem;
+  padding-right: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.texto-restaurante{
+  color: #1a1a1a;
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 0.15rem;
+   
+}
+
+.lista-enlaces {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+}
+ .lista-enlaces li{
+  margin-right: 2.8rem;
+ }
+
+ .lista-enlaces a{
+  color: #555555;
+  font-weight: bold;
+  text-decoration: none;
+ }
+
+ .reservar{
+  text-decoration: none;
+  background-color: #c0392b;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 0.6rem 1.6rem;
+  margin: 0;
+  border-radius: 0.6rem;
+ }
+
+  .reservar:hover{
+    color: #a93226;
+  }
+
+  .hero{
+  background-color: #000000;
+  padding: 6.4rem 3.2rem;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+
+ }
+
+ .pill{
+  color: #c0392b;
+  border: 0.1rem solid rgba(192,57,43,0.5);
+  font-size: 1.6rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: 2rem;
+  margin-bottom: 2rem;
+ }
+
+ .h1{
+  color: #ffffff;
+  font-size: 3.6rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-top: 1.4rem;
+ }
+
+ .h1-rojo{
+  color: #c0392b;
+  font-size: 3.6rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-top: 1.4rem;
+  flex-basis: 50%;
+ }
+
+ .parrafo-descriptivo{
+  color: #888888;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  max-width: 34rem;
+  margin-bottom: 2.8rem;
+  flex-basis: 50%;
+ }
+
+ .contenedor-botones{
+  display: flex;
+  align-items: center;
+
+ }
+
+ .boton-primario{
+  background-color: #c0392b;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 1rem 2.2rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  margin-right: 1rem;
+ }
+
+ .boton-secundario{
+  background-color: transparent;
+  border: 0.1rem solid rgba(255,255,255,0.2);
+  color: #cccccc;
+  font-size: 1.2rem;
+  padding: 1rem 1.8rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+ }
+
+ .contenedor-seccion-2{
+  color: #ffffff;
+  padding: 4.8rem 3.2rem;
+ }
+
+ .encabezado-seccion{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.8rem;
+ }
+
+ .etiqueta-superior{
+color: #c0392b;
+font-size: 1rem;
+margin-bottom: 0.6rem;
+ }
+
+ .h2-nuestro-menu{
+  font-size: 2.2rem;
+  font-weight: bold;
+ }
+
+ .enlace{
+  color: #555555;
+  border-bottom: 0.1rem solid #e0ddd5;
+ }
+
+ .enlace:hover{
+  color: #c0392b;
+  border-color:#c0392b ;
+ }
+
+ .tarjetas{
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  flex-basis: 25%;
+ }
+
+ .tarjeta-productos{
+  background-color: #ffffff;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 1rem;
+  overflow: hidden;
+  flex-basis: 25%;
+ }
+
+ .margen{
+  margin-right: 1rem;
+ }
+
+ .imagenes-nuestro-menu{
+  height: 20rem;
+  width: 100%;
+  object-fit: cover;
+ }
+
+ .nombre-nuestro-menu{
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+ }
+
+.descripcion-nuestro-menu{
+  font-size: 1.1rem;
+  color: #555555;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.pie-tarjeta{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.precio-nuestro-menu{
+  color: #c0392b;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.boton-nuestro-menu{
+  background-color: #1a1a1a;
+  color: #ffffff;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boton-nuestro-menu:hover{
+  color: #c0392b;
+}
+
+ .contenedor-los-mas-pedidos{
+  background-color: #f2f0eb;
+  padding: 4.8rem 3.2rem;
+  border-top: 0.1rem solid #e0ddd5;
+  border-bottom: 0.1rem solid #e0ddd5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.columna-izquierda{
+  flex-basis: 28rem;
+  flex-shrink: 0;
+  margin-right: 4.8rem;
+}
+
+.etiqueta-superior-favoritos{
+  color: #c0392b;
+  font-size: 1rem;
+}
+
+.h2-los-mas-pedidos{
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.parrafo-favorito{
+  font-size: 1.2rem;
+  color: #555555;
+  line-height: 1.7;
+}
+
+.productos-derecha{
+  flex-grow: 1;
+}
+
+.productos-derecha li{
+  display: flex;
+  align-items: center;
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+}
+
+.border-botton-productos-derecha{
+  border-bottom: 0.1rem solid #e0ddd5;
+}
+.productos-derecha li img{
+  width: 5.2rem;
+  height: 5.2rem;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  margin-right: 1.4rem;
+}
+
+.productos-derecha li article{
+  display: flex;
+}
+
+.productos-derecha li article div span{
+  font-size: 1.2rem;
+  font-weight: 500;
+  justify-content: flex-start;
+  display: flex;
+}
+
+.productos-derecha li article div small{
+  font-size: 1.1rem;
+  color: #555555;
+}
+
+.productos-derecha li div span{
+  
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.productos-derecha li div small{
+  font-size: 1rem;
+  color: #555555;
+}
+
+.productos-derecha li div{
+  margin-left: auto;
+  text-align: right;
+}
+
+.productos-derecha li article div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.color-rojo{
+  color: #c0392b;
+}
+
+.contenedor-sobre-nosotros{
+  background-color: #ffffff;
+  padding: 4.8rem 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contenedor-sobre-nosotros div{
+  flex-basis: 45%;
+}
+
+.contenedor-sobre-nosotros div span{
+  color: #c0392b;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.contenedor-sobre-nosotros div h2{
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.6rem;
+}
+
+.contenedor-sobre-nosotros div p{
+  font-size: 1.3rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.contenedor-sobre-nosotros section{
+  flex-basis: 45%;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 1rem;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.contenedor-sobre-nosotros section div{
+  flex-basis: 33.33%;
+  background-color: #ffffff;
+  padding: 2rem 1.6rem;
+  text-align: center;
+  }
+
+.border-right-nosotros{
+  border-right: 0.1rem solid #e0ddd5;
+}
+
+.contenedor-sobre-nosotros section div span{
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+.contenedor-sobre-nosotros section div small{
+  font-size: 1,1rem;
+  color: #555555;
+  margin-top: 0.4rem;
+}
+
+.contenedor-contacto{
+  background-color: #f2f0eb;
+  padding: 4.8rem 3.2rem;
+  border-top: 0.1rem solid #e0ddd5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.contenedor-izquierda{
+  flex-basis: 40%;
+}
+
+.contenedor-izquierda span{
+  color: #c0392b;
+  font-size: 1rem;
+}
+
+.contenedor-izquierda h2{
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.6rem;
+}
+
+.contenedor-izquierda p{
+  font-size: 1.3rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 2.4rem;
+}
+
+.contenedor-izquierda ul{
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+.contenedor-izquierda ul li{
+  font-size: 1.2rem;
+  color: #555555;
+   margin: 1rem;
+}
+
+.contenedor-izquierda ul li a{
+  color: #c0392b;
+}
+
+.contenedor-derecho{
+  flex-basis: 50%;
+  background-color: #ffffff;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 1rem;
+  padding: 2.4rem;
+}
+
+.contenedor-derecho form{
+  display: flex;
+  flex-direction: column;
+  margin: 1rem
+}
+
+.contenedor-derecho form label{
+  font-size: 1.1rem;
+  color: #555555;
+  margin-bottom: 1rem;
+
+}
+
+.contenedor-derecho form input{
+  margin-bottom: 1rem;
+}
+
+.contenedor-derecho form textarea{
+  background-color: #f9f8f5;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 0.6rem;
+  padding: 0.9rem 1.2rem;
+  font-size: 1.2rem;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.contenedor-derecho form button{
+  background-color: #c0392b;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.6rem;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.contenedor-footer{
+  background-color: #111111;
+  padding: 3.6rem 3.2rem 2rem;
+}
+
+.contenedor-footer-arriba{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 2.8rem;
+}
+
+.contenedor-footer-arriba section{
+  flex-basis: 35%;
+}
+
+.contenedor-footer-arriba section h3{
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1.2rem;  
+}
+
+.contenedor-footer-arriba section p{
+  color: #666666;
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+
+.contenedor-footer-arriba div h4 {
+  color: #999999;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.contenedor-footer-arriba div{
+  flex: 18%;
+}
+
+.contenedor-footer-arriba div ul{
+color: #666666;
+line-height: 1.9; 
+font-size: 1.1rem; 
+list-style: none;
+padding: 0;
+}
+
+.contenedor-footer-arriba div ul li a{
+  color: #666666;
+  text-decoration: none;
+}
+
+.barra-inferior{
+  border-top: 0.1rem solid #222222;
+  padding-top: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.barra-inferior p{
+  font-size: 1rem;
+  color: #444444;
+}
+
+.barra-inferior ul{
+  display: flex;
+}
+
+.barra-inferior ul li{
+  margin-right: 1.6rem;
+  list-style: none;
+}
+
+.barra-inferior ul li a{
+  font-size: 1rem;
+  color: #444444;
+  text-decoration: none;
+
+}
